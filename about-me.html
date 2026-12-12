@@ -1,0 +1,445 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>BAJRA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ /* css critical for initial loading */
+  a, abbr, acronym, address, applet, article, aside, audio,
+    b, blockquote, big, body,
+    center, canvas, caption, cite, code, command,
+    datalist, dd, del, details, dfn, dl, div, dt,
+    em, embed,
+    fieldset, figcaption, figure, font, footer, form,
+    h1, h2, h3, h4, h5, h6, header, hgroup, html,
+    i, iframe, img, ins,
+    kbd,
+    keygen,
+    label, legend, li,
+    meter,
+    nav,
+    object, ol, output,
+    p, pre, progress,
+    q,
+    s, samp, section, small, span, source, strike, strong, sub, sup,
+    table, tbody, tfoot, thead, th, tr, tdvideo, tt,
+    u, ul,
+    var {
+      background: transparent;
+      border: 0 none;
+      font-size: 100%;
+      margin: 0;
+      padding: 0;
+      vertical-align: baseline;
+    }
+    ul, li {
+    	list-style: none;
+    }
+    img {
+    	height: auto;
+    	max-width: 100%;
+    }
+    body {
+      color: white;
+    }
+    a {
+  color: white;
+}
+h1, h2, h3, h4, h5, h6 {
+    	font-style: normal;
+    	font-weight: normal;
+      -webkit-transition: font-size 0.5s linear;
+      -moz-transition: font-size 0.5s linear;
+      transition: font-size 0.5s linear;
+    }
+
+.header-wrap {
+	width: 100%;
+	height: 102px;
+	background: rgba(0,0,0,0.87);
+	position: absolute;
+	top: 0;
+	z-index: 2;
+}
+.header {
+	width: 76%;
+	height: 102px;
+	margin: 0 auto;
+}
+.header h1 {
+	display: block;
+	float: left;
+	width: 159px;
+	height: 37px;
+	padding-top: 30px;
+}
+
+nav {
+	float: right;
+}
+.nav {
+	display: block;
+	padding-top: 5px;
+	font-family: 'helioscondregular', Arial, Helvetica, sans-serif;
+}
+.nav ul {
+	padding-top: 30px;
+}
+.nav ul li {
+	list-style: none;
+	display: block;
+	float: left;
+	font-size: 25px;
+	margin-right: 25px;
+}
+.nav ul li:last-child {
+	margin-right: 0;
+}
+.nav li a {
+	color: #fff;
+	text-decoration: none;
+}
+.nav li a:hover {
+	text-decoration: none;
+}
+.banner{
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	left: 0;
+	overflow: hidden;
+	position: relative;
+	right: 0;
+	top: 0;
+}
+.banner {
+	height: 100vh;
+}
+
+.banner img {
+      width: 100%;
+      height: 100%;
+      vertical-align: middle;
+      min-width: 100vw;
+      object-fit: cover;
+	 /* object-position: 60%;*/
+}
+#main-content {
+	width: 100%;
+	margin: 0 auto;
+}
+
+.about-page {
+	width: 1025px;
+	margin: 0 auto;
+}
+#about-home, #portfolio-home, #sale-home {
+	width: 100%;
+	margin: 0 auto;
+	padding-top: 30px;
+}
+
+.content {
+	width: 76%;
+	margin: 0 auto;
+	padding-bottom: 5px;
+}
+/*home*/
+#about-home h1, #portfolio-home h1, #sale-home h1 {
+	width: 100%;
+	font-family: 'bank_gothicregular', Arial, Helvetica, sans-serif;
+	font-size: 35px;
+	text-transform: uppercase;
+	text-align: center;
+	margin-bottom: 50px;
+}
+#about-home h1 {
+	background: url(../images/pink-dot.png) repeat-x;
+	color: #dc4e8a;
+}
+#portfolio-home h1 {
+	background: url(../images/blue-dot.png) repeat-x;
+	color: #3fbfcc;
+}
+#sale-home h1 {
+	background: url(../images/yellow-dot.png) repeat-x;
+	color: #ffc20f;
+}
+#portfoliolist .portfolio {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	width:23%;
+	margin:1%;
+	display:none;
+	float:left;
+	overflow:hidden;
+}
+.template-page {
+	width: 1025px;
+	margin: 0 auto;
+	padding-bottom: 40px;
+}
+.template-page ul {
+	float: left;
+	padding-bottom: 30px;
+	width: 1012px;
+	padding-left: 13px; 
+}
+
+.template-page ul li {
+	list-style: none;
+	display: block;
+	float: left;
+	width: 483px;
+	height: 217px;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	border: 5px solid #eae9e8;
+	margin: 0 13px 13px 0;
+	
+}
+/*end home*/
+footer {
+	position: relative;
+	top: 0;
+	left: 0;
+	right: 0;
+	width: 100%;
+	min-height: auto;
+	overflow: hidden;
+	background: url(images/map.jpg) no-repeat center center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: top;
+	z-index: 1;
+}
+.footer-wrap {
+	width: 76%;
+	margin: 0 auto;
+	padding: 40px 0;
+}
+.contact-ft {
+	float: left;
+	width: 610px;
+}
+.ft-rt {
+	float: right;
+}
+.contact-ft ul li {
+	list-style: none;
+	display: block;
+	float: left;
+	margin-bottom: 22px;
+}
+.name-icon, .email-icon, .phone-icon, .location-icon {
+	display: block;
+	width: 55px;
+	height: 55px;
+}
+
+.name-icon {
+	background: url(images/name-icon.png) no-repeat;
+}
+.email-icon {
+	background: url(images/email-icon.png) no-repeat;
+}
+.phone-icon {
+	background: url(images/phone-icon.png) no-repeat;
+}
+.location-icon {
+	background: url(images/location-icon.png) no-repeat;
+}
+.comment-icon {
+	display: block;
+	width: 55px;
+	height: 160px;
+	background: url(images/comment-icon.png) no-repeat;
+}
+.send-btn {
+	width: 105px;
+	height: 160px;
+	background: url(images/send.png) no-repeat;
+	padding: 0;
+	border: none;
+	cursor: pointer;
+}
+.contact-ft li li.width-479 {
+	width: 454px;
+	height: 160px;
+	background: #dfdfdf;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+}
+.contact-ft li li.width-106 {
+	width: 106px;
+	height: 160px;
+	background: none;
+}
+.contact-ft li li textarea {
+	float: left;
+	width: 370px;
+	height: 138px;
+	background: transparent;
+	border: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	color: #545454;
+	padding: 10px 0 10px 20px;
+	resize: none;
+}
+.contact-ft ul li li {
+	float: left;
+	display: block;
+	width: 280px;
+	height: 55px;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	border-radius: 6px;
+	background: #dfdfdf;
+	margin: 0 25px 0 0;
+}
+.contact-ft li li .input {
+	float: left;
+	width: 180px;
+	background: transparent;
+	border: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	height: 23px;
+	padding: 16px 0 16px 20px;
+	color: #545454;
+}
+
+img.antimoderate {
+	display: inline-block;
+}
+img[data-hq-src] {
+	filter: blur(10px);
+	transition: filter 0.3s;
+}
+img[data-hq-src][data-hq-loaded] {
+	filter: blur(0px);
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<header>
+	<section id="top-wrap">
+    	<div class="header-wrap">
+            <div class="header">
+                <h1><a href="http://www.bajra.com.np/"><img src="images/bajra-logo.png" alt="" /></a></h1>
+                
+                <nav>
+                	<div class="nav">
+                    	<ul>
+                        	<li class="about-icon"><a href="about-me.html">About Me</a></li>
+                            <li class="portfolio-icon"><a href="portfolio.html">Portfolio</a></li>
+                            <li class="template-icon"><a href="templates-for-sales.html">Sale Templates</a></li>
+                       </ul>
+                    </div>
+                </nav>
+
+            </div>
+            <!-- end header -->
+        </div>
+        <!-- end header-wrap -->
+        
+        <div class="banner-inner">
+
+            <div class="main-logo2">
+					<img src="images/logo-inner.png"/>
+                </div>
+                <!-- end main-logo -->
+                
+                </div>
+        <!-- end banner-inner -->
+    </section>
+</header>
+
+   <section id="main-content">
+        	            
+            <div id="about-home">
+            	<h1><span>About Bajra</span></h1>
+                <div class="content">
+                <section class="about-page" style="padding-bottom:50px;">
+                <p>Here at Bajra we offer Web Design and Consultancy services.</p>
+<p>We can create original logos or web pages for you or you can choose from 
+an extensive collection of templates that we can modify to your own requirements.</p>
+                </section>
+                </div>
+                <!-- end content -->
+            </div>
+            <!-- end about-home -->
+            
+        </section>
+ 
+ </div>
+ 
+ <footer class="footer">
+  <div class="footer-wrap">
+
+    <aside class="ft-rt">
+      <ul>
+        <li><a href="https://www.facebook.com/Bajra-440564122703425/?fref=ts" target="_blank"><img src="images/facebook.png" /></a></li>
+        <li><a href="mailto:lina.mbaj@gmail.com"><img src="images/email.png" /></a></li>
+      </ul>
+    </aside>
+    <!-- end ft-rt -->
+    
+    <div class="clearfix"></div>
+  </div>
+  <!-- end footer-wrap --> 
+  
+</footer>
+
+
+<noscript id="deferred-styles">
+<link href="css/main.css" rel="stylesheet" type="text/css">
+<link href="css/jquery.fancybox.css"  rel="stylesheet" type="text/css" media="screen" />
+<link href="css/portfolio.css" rel="stylesheet">
+</noscript>
+
+<script>
+    // progressively load images
+    var els = document.querySelectorAll("[data-hq-src]")
+    for (var i = 0, l = els.length; i < l; i++) {
+      var img = els[i];
+      var hqSrc = img.dataset.hqSrc;
+      if (hqSrc) {
+        var hqImage = new Image();
+        hqImage.onload = function () {
+          img.src = hqSrc;
+          img.dataset.hqLoaded = '';
+        }
+        hqImage.src = hqSrc;
+      }
+    }
+  </script> 
+<script>
+    // load styles async
+    var loadDeferredStyles = function() {
+      var addStylesNode = document.getElementById("deferred-styles");
+      var replacement = document.createElement("div");
+      replacement.innerHTML = addStylesNode.textContent;
+      document.body.appendChild(replacement)
+      addStylesNode.parentElement.removeChild(addStylesNode);
+    };
+    var raf = requestAnimationFrame || mozRequestAnimationFrame || webkitRequestAnimationFrame || msRequestAnimationFrame;
+    if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });
+    else window.addEventListener('load', loadDeferredStyles);
+  </script>
+  
+<script src="js/main.js"></script>
+<script type="text/javascript" src="js/jquery.fancybox.js"></script> 
+<script type="text/javascript" src="js/jquery.easing.min.js"></script> 
+<script type="text/javascript" src="js/jquery.mixitup.min.js"></script> 
+</body>
+</html>
